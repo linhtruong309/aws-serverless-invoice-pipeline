@@ -1,0 +1,36 @@
+{
+  "name": "icheck-graphql",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GraphQL review API for the invoice pipeline (Apollo Server on AWS Lambda)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch dev/local-server.ts",
+    "build": "esbuild src/lambda.ts --bundle --platform=node --target=node22 --format=esm --minify --outfile=dist/index.mjs --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.2",
+    "@aws-sdk/client-dynamodb": "^3.1181.0",
+    "@aws-sdk/client-s3": "^3.1181.0",
+    "@aws-sdk/lib-dynamodb": "^3.1181.0",
+    "@aws-sdk/s3-request-presigner": "^3.1181.0",
+    "graphql": "^16.15.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.164",
+    "@types/node": "^22.20.7",
+    "aws-sdk-client-mock": "^4.1.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "^13.0.0"
+  }
+}

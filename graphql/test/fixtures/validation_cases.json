@@ -1,0 +1,749 @@
+[
+  {
+    "name": "golden invoice_01_grid.pdf",
+    "invoice": {
+      "invoice_no": "AP-000101",
+      "date": "05/10/2026",
+      "line_items": [
+        {
+          "desc": "Gạo ST25 túi 5kg",
+          "qty": 20,
+          "unit_price": 145000,
+          "amount": 2900000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Dầu ăn 1L",
+          "qty": 36,
+          "unit_price": 52000,
+          "amount": 1872000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Đường tinh luyện 1kg",
+          "qty": 50,
+          "unit_price": 24000,
+          "amount": 1200000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Nước mắm 500ml",
+          "qty": 24,
+          "unit_price": 38000,
+          "amount": 912000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 6884000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 688400
+      },
+      "grand_total": 7572400
+    },
+    "issues": []
+  },
+  {
+    "name": "golden invoice_02_mixed_vat.pdf",
+    "invoice": {
+      "invoice_no": "MT-004455",
+      "date": "12/10/2026",
+      "line_items": [
+        {
+          "desc": "Sữa tươi hộp 1L",
+          "qty": 48,
+          "unit_price": 31000,
+          "amount": 1488000,
+          "vat_rate": 8
+        },
+        {
+          "desc": "Bánh quy bơ 400g",
+          "qty": 30,
+          "unit_price": 42000,
+          "amount": 1260000,
+          "vat_rate": 8
+        },
+        {
+          "desc": "Nước rửa chén 750ml",
+          "qty": 20,
+          "unit_price": 36000,
+          "amount": 720000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Giấy vệ sinh lốc 10",
+          "qty": 40,
+          "unit_price": 85000,
+          "amount": 3400000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Nước suối 500ml",
+          "qty": 25,
+          "unit_price": 78000,
+          "amount": 1950000,
+          "vat_rate": 8
+        }
+      ],
+      "subtotal": 8818000,
+      "discount": 0,
+      "vat_by_rate": {
+        "8": 375840,
+        "10": 412000
+      },
+      "grand_total": 9605840
+    },
+    "issues": []
+  },
+  {
+    "name": "golden invoice_03_plain.pdf",
+    "invoice": {
+      "invoice_no": "HB-2026/0731",
+      "date": "18/10/2026",
+      "line_items": [
+        {
+          "desc": "Cước vận chuyển nội thành",
+          "qty": 12,
+          "unit_price": 850000,
+          "amount": 10200000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Phí bốc xếp",
+          "qty": 12,
+          "unit_price": 150000,
+          "amount": 1800000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Phụ phí chờ hàng",
+          "qty": 5,
+          "unit_price": 120000,
+          "amount": 600000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 12600000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 1260000
+      },
+      "grand_total": 13860000
+    },
+    "issues": []
+  },
+  {
+    "name": "golden invoice_04_wrapped.pdf",
+    "invoice": {
+      "invoice_no": "VL-0098213",
+      "date": "22/10/2026",
+      "line_items": [
+        {
+          "desc": "Xi măng PCB40 bao 50kg, loại dùng cho xây tô và đổ bê tông",
+          "qty": 200,
+          "unit_price": 92000,
+          "amount": 18400000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Thép phi 10 cây dài 11,7m",
+          "qty": 80,
+          "unit_price": 148000,
+          "amount": 11840000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Cát xây tô loại 1, xe 4 khối, giao tận công trình",
+          "qty": 6,
+          "unit_price": 1200000,
+          "amount": 7200000,
+          "vat_rate": 8
+        },
+        {
+          "desc": "Sơn nước nội thất thùng 18L, màu trắng mờ, chống nấm mốc",
+          "qty": 8,
+          "unit_price": 1650000,
+          "amount": 13200000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 50640000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 4344000,
+        "8": 576000
+      },
+      "grand_total": 55560000
+    },
+    "issues": []
+  },
+  {
+    "name": "golden invoice_05_english.pdf",
+    "invoice": {
+      "invoice_no": "OS-77120",
+      "date": "27/10/2026",
+      "line_items": [
+        {
+          "desc": "A4 paper ream 80gsm",
+          "qty": 100,
+          "unit_price": 68000,
+          "amount": 6800000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Ballpoint pens (box of 20)",
+          "qty": 30,
+          "unit_price": 45000,
+          "amount": 1350000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Heavy-duty stapler",
+          "qty": 10,
+          "unit_price": 85000,
+          "amount": 850000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 9000000,
+      "discount": 450000,
+      "vat_by_rate": {
+        "10": 855000
+      },
+      "grand_total": 9405000
+    },
+    "issues": []
+  },
+  {
+    "name": "golden invoice_06_wrong_total.pdf",
+    "invoice": {
+      "invoice_no": "DL-550231",
+      "date": "29/10/2026",
+      "line_items": [
+        {
+          "desc": "Quạt đứng công nghiệp",
+          "qty": 6,
+          "unit_price": 1350000,
+          "amount": 8100000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Ổ cắm điện 5m",
+          "qty": 15,
+          "unit_price": 95000,
+          "amount": 1425000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Bóng đèn LED 12W",
+          "qty": 40,
+          "unit_price": 32000,
+          "amount": 1280000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 10805000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 1080500
+      },
+      "grand_total": 11895500
+    },
+    "issues": [
+      "subtotal - discount + VAT = 11885500 != grand total 11895500"
+    ]
+  },
+  {
+    "name": "golden invoice_07_unfamiliar_layout.pdf",
+    "invoice": {
+      "invoice_no": "BL-2026-1187",
+      "date": "30/10/2026",
+      "line_items": [
+        {
+          "desc": "Standing desk, oak",
+          "qty": 4,
+          "unit_price": 3200000,
+          "amount": 12800000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Ergonomic chair",
+          "qty": 6,
+          "unit_price": 2150000,
+          "amount": 12900000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Monitor arm",
+          "qty": 10,
+          "unit_price": 480000,
+          "amount": 4800000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 30500000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 3050000
+      },
+      "grand_total": 33550000
+    },
+    "issues": []
+  },
+  {
+    "name": "consistent invoice",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": []
+  },
+  {
+    "name": "line math error",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2500,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": [
+      "line 1: qty x unit price does not equal amount",
+      "sum of lines 2500 != subtotal 2000",
+      "VAT 10%: expected about 250, found 200"
+    ]
+  },
+  {
+    "name": "subtotal mismatch",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 1999,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": [
+      "sum of lines 2000 != subtotal 1999",
+      "subtotal - discount + VAT = 2199 != grand total 2200"
+    ]
+  },
+  {
+    "name": "missing grand total",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": null
+    },
+    "issues": [
+      "missing grand total"
+    ]
+  },
+  {
+    "name": "missing subtotal",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": null,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": [
+      "missing subtotal"
+    ]
+  },
+  {
+    "name": "missing header fields",
+    "invoice": {
+      "invoice_no": null,
+      "date": "",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": [
+      "missing invoice number",
+      "missing date"
+    ]
+  },
+  {
+    "name": "no line items",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": [
+      "no line items found"
+    ]
+  },
+  {
+    "name": "wrong VAT amount",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 900
+      },
+      "grand_total": 2900
+    },
+    "issues": [
+      "VAT 10%: expected about 200, found 900"
+    ]
+  },
+  {
+    "name": "VAT rate missing from footer",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {},
+      "grand_total": 2000
+    },
+    "issues": [
+      "VAT 10%: expected about 200, found None"
+    ]
+  },
+  {
+    "name": "zero subtotal skips VAT check",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 0,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 200
+    },
+    "issues": [
+      "sum of lines 2000 != subtotal 0"
+    ]
+  },
+  {
+    "name": "half-way VAT rounds to even",
+    "invoice": {
+      "invoice_no": "R-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 1,
+          "unit_price": 25,
+          "amount": 25,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 25,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 4
+      },
+      "grand_total": 29
+    },
+    "issues": [
+      "VAT 10%: expected about 2, found 4"
+    ]
+  },
+  {
+    "name": "issue order follows line order",
+    "invoice": {
+      "invoice_no": "O-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 1,
+          "unit_price": 100000,
+          "amount": 100000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "b",
+          "qty": 1,
+          "unit_price": 100000,
+          "amount": 100000,
+          "vat_rate": 8
+        }
+      ],
+      "subtotal": 200000,
+      "discount": 0,
+      "vat_by_rate": {
+        "8": 1,
+        "10": 1
+      },
+      "grand_total": 200002
+    },
+    "issues": [
+      "VAT 10%: expected about 10000, found 1",
+      "VAT 8%: expected about 8000, found 1"
+    ]
+  },
+  {
+    "name": "mixed VAT with one wrong rate",
+    "invoice": {
+      "invoice_no": "MT-004455",
+      "date": "12/10/2026",
+      "line_items": [
+        {
+          "desc": "Sữa tươi hộp 1L",
+          "qty": 48,
+          "unit_price": 31000,
+          "amount": 1488000,
+          "vat_rate": 8
+        },
+        {
+          "desc": "Bánh quy bơ 400g",
+          "qty": 30,
+          "unit_price": 42000,
+          "amount": 1260000,
+          "vat_rate": 8
+        },
+        {
+          "desc": "Nước rửa chén 750ml",
+          "qty": 20,
+          "unit_price": 36000,
+          "amount": 720000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Giấy vệ sinh lốc 10",
+          "qty": 40,
+          "unit_price": 85000,
+          "amount": 3400000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Nước suối 500ml",
+          "qty": 25,
+          "unit_price": 78000,
+          "amount": 1950000,
+          "vat_rate": 8
+        }
+      ],
+      "subtotal": 8818000,
+      "discount": 0,
+      "vat_by_rate": {
+        "8": 376340,
+        "10": 412000
+      },
+      "grand_total": 9605840
+    },
+    "issues": [
+      "subtotal - discount + VAT = 9606340 != grand total 9605840",
+      "VAT 8%: expected about 375840, found 376340"
+    ]
+  },
+  {
+    "name": "discount scales VAT base",
+    "invoice": {
+      "invoice_no": "OS-77120",
+      "date": "27/10/2026",
+      "line_items": [
+        {
+          "desc": "A4 paper ream 80gsm",
+          "qty": 100,
+          "unit_price": 68000,
+          "amount": 6800000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Ballpoint pens (box of 20)",
+          "qty": 30,
+          "unit_price": 45000,
+          "amount": 1350000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Heavy-duty stapler",
+          "qty": 10,
+          "unit_price": 85000,
+          "amount": 850000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 9000000,
+      "discount": 450000,
+      "vat_by_rate": {
+        "10": 855000
+      },
+      "grand_total": 9405000
+    },
+    "issues": []
+  },
+  {
+    "name": "discount changed without VAT",
+    "invoice": {
+      "invoice_no": "OS-77120",
+      "date": "27/10/2026",
+      "line_items": [
+        {
+          "desc": "A4 paper ream 80gsm",
+          "qty": 100,
+          "unit_price": 68000,
+          "amount": 6800000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Ballpoint pens (box of 20)",
+          "qty": 30,
+          "unit_price": 45000,
+          "amount": 1350000,
+          "vat_rate": 10
+        },
+        {
+          "desc": "Heavy-duty stapler",
+          "qty": 10,
+          "unit_price": 85000,
+          "amount": 850000,
+          "vat_rate": 10
+        }
+      ],
+      "subtotal": 9000000,
+      "discount": 451000,
+      "vat_by_rate": {
+        "10": 855000
+      },
+      "grand_total": 9405000
+    },
+    "issues": [
+      "subtotal - discount + VAT = 9404000 != grand total 9405000",
+      "VAT 10%: expected about 854900, found 855000"
+    ]
+  },
+  {
+    "name": "line without VAT rate",
+    "invoice": {
+      "invoice_no": "X-1",
+      "date": "01/01/2026",
+      "line_items": [
+        {
+          "desc": "a",
+          "qty": 2,
+          "unit_price": 1000,
+          "amount": 2000,
+          "vat_rate": null
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "vat_by_rate": {
+        "10": 200
+      },
+      "grand_total": 2200
+    },
+    "issues": []
+  }
+]
