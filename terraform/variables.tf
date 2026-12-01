@@ -38,3 +38,16 @@ variable "api_burst_limit" {
   type        = number
   default     = 10
 }
+
+variable "reviewer_key" {
+  description = "Shared key the review dashboard sends to approve or correct invoices. Leave empty to turn reviewing off."
+  type        = string
+  default     = ""
+  sensitive   = true
+}
+
+variable "dashboard_origins" {
+  description = "Browser origins allowed to call the API, e.g. https://<user>.github.io for the hosted dashboard"
+  type        = list(string)
+  default     = ["http://localhost:5173"]
+}

@@ -1,1 +1,6 @@
 alert_email = "your-email@example.com"
+
+# Review dashboard (graphql.tf). Make up a long random key, e.g. `openssl rand -hex 24`,
+# and type it into the dashboard's "Reviewer sign-in". Leave empty to turn reviewing off.
+reviewer_key      = ""
+dashboard_origins = ["http://localhost:5173", "https://linhtruong309.github.io"]

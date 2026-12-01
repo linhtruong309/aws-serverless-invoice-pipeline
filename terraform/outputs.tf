@@ -20,3 +20,8 @@ output "api_url" {
   description = "Base URL of the read-only invoice query API"
   value       = aws_apigatewayv2_stage.default.invoke_url
 }
+
+output "graphql_url" {
+  description = "GraphQL review API: set it as VITE_GRAPHQL_URL for the dashboard"
+  value       = "${aws_apigatewayv2_stage.default.invoke_url}graphql"
+}
