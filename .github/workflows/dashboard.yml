@@ -1,0 +1,53 @@
+# Publishes the review dashboard to GitHub Pages on every push to main.
+# One-time setup: Settings > Pages > Source: "GitHub Actions", and add a repository variable
+# GRAPHQL_URL (Settings > Secrets and variables > Actions > Variables) set to
+# `terraform output -raw graphql_url`. Until that variable exists, this workflow does nothing.
+name: dashboard
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: vars.GRAPHQL_URL != ''
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build
+        working-directory: web
+        env:
+          VITE_GRAPHQL_URL: ${{ vars.GRAPHQL_URL }}
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+        run: |
+          npm ci
+          npm run build
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/dist
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
