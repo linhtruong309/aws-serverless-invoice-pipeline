@@ -63,6 +63,15 @@ resource "aws_lambda_function" "api" {
 resource "aws_apigatewayv2_api" "api" {
   name          = "${var.name_prefix}-api"
   protocol_type = "HTTP"
+
+  # Lets the review dashboard (a static site on another origin) call the API.
+  # API Gateway answers the browser's preflight OPTIONS requests itself.
+  cors_configuration {
+    allow_origins = var.dashboard_origins
+    allow_methods = ["GET", "POST", "OPTIONS"]
+    allow_headers = ["content-type", "x-reviewer-key"]
+    max_age       = 3600
+  }
 }
 
 resource "aws_apigatewayv2_integration" "api" {
@@ -72,7 +81,8 @@ resource "aws_apigatewayv2_integration" "api" {
   payload_format_version = "2.0"
 }
 
-# Only GET routes exist, so the API cannot be used to change data
+# Only GET routes reach the .NET API, so it cannot be used to change data.
+# Reviews go through POST /graphql (graphql.tf), which needs the reviewer key.
 resource "aws_apigatewayv2_route" "api" {
   for_each = toset([
     "GET /",
